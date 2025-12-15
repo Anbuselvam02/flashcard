@@ -1,0 +1,14 @@
+com\enoch\flashcard\model\UserQuestionStat.class
+com\enoch\flashcard\repo\FlashcardRepository.class
+com\enoch\flashcard\config\AppConfig.class
+com\enoch\flashcard\model\Flashcard.class
+com\enoch\flashcard\config\RedisConfig.class
+com\enoch\flashcard\dto\UserQuestionStatDTO.class
+com\enoch\flashcard\repo\UserQuestionStatRepository.class
+com\enoch\flashcard\dto\WrongQuestionDTO.class
+com\enoch\flashcard\service\FlashcardService.class
+com\enoch\flashcard\model\Question.class
+com\enoch\flashcard\FlashcardApplication.class
+com\enoch\flashcard\controller\FlashcardController.class
+com\enoch\flashcard\repo\QuestionRepository.class
+com\enoch\flashcard\dto\QuestionDTO.class
