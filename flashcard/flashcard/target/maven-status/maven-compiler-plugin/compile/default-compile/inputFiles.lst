@@ -1,0 +1,14 @@
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\dto\QuestionDTO.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\repo\FlashcardRepository.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\model\Flashcard.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\model\Question.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\config\AppConfig.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\FlashcardApplication.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\controller\FlashcardController.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\dto\UserQuestionStatDTO.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\model\UserQuestionStat.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\config\RedisConfig.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\repo\QuestionRepository.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\repo\UserQuestionStatRepository.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\service\FlashcardService.java
+C:\Users\Riyas\Downloads\flashcard\flashcard\src\main\java\com\enoch\flashcard\dto\WrongQuestionDTO.java
